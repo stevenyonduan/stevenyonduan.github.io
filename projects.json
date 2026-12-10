@@ -4,7 +4,7 @@
     "title": "SOWCIAL — Social Impact Platform",
     "featured": true,
     "status": "Georgia Tech Senior Design · MVP delivered to client",
-    "description": "My team and I built SOWCIAL to help Atlanta-area volunteers find opportunities, connect with nonprofits, and track their volunteer hours. Nonprofits can post opportunities, recruit volunteers, and verify submitted hours. We delivered the MVP to our client at the end of the semester.",
+    "description": "My team and I built SOWCIAL to help Atlanta-area volunteers find opportunities, connect with nonprofits, and track their volunteer hours. Nonprofits can post opportunities, recruit volunteers, and verify submitted hours.",
     "stack": [
       "React",
       "TypeScript",
@@ -12,7 +12,7 @@
       "Spring Boot",
       "PostgreSQL",
       "Supabase",
-      "Codex (GPT-6.2)"
+      "Codex"
     ],
     "links": [
       {
@@ -56,14 +56,14 @@
         "caption": "Volunteer profile"
       }
     ],
-    "favorite": "SOWCIAL is my favorite because of the purpose it serves and the difference it could make in people’s lives. Working on it with my team gave me a clearer sense of the kind of work I want to do: build software that means something to the people who use it."
+    "favorite": "SOWCIAL is my favorite because of its purpose and the difference it could make in people’s lives. Building it with my team clarified what I want to do: create software that matters to the people who use it."
   },
   {
     "id": "meridian",
     "title": "Meridian — Personal Finance App",
     "featured": true,
     "status": "Georgia Tech · Team project",
-    "description": "My team and I built Meridian to help people manage their money in one place and see how today’s decisions could affect the months ahead. Users can record transactions or import them from a linked demo bank account, review spending by month or category, and set budgets and savings goals. A simulator shows how a major purchase or income change could affect the next 12 months. The built-in assistant answers spending questions and can pass a spending report to a budgeting workflow that calculates a proposed limit. Users review the proposal and decide whether to save it.",
+    "description": "My team and I built Meridian to help people manage their money in one place and see how today’s decisions could affect the months ahead. It includes transaction tracking, spending insights, budgets and savings goals, 12-month forecasting, and a built-in AI assistant.",
     "stack": [
       "React",
       "TypeScript",
@@ -73,8 +73,8 @@
       "Plaid Sandbox",
       "OpenAI API",
       "Google App Engine",
-      "Codex (GPT-5, GPT-6)",
-      "Claude Code (Opus 5.5, Sonnet 5.5)"
+      "Codex",
+      "Claude Code"
     ],
     "links": [
       {
