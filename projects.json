@@ -135,7 +135,7 @@
     "title": "Dual-Channel FPGA Countdown Timer",
     "featured": true,
     "status": "Georgia Tech · Hardware team project",
-    "description": "My team and I built a hardware peripheral that runs two independent countdown timers on an FPGA. Each timer can start, pause, resume, and reset independently, with timing options from tenths of a second to minutes. To demonstrate it, we wrote a chess clock in SCOMP assembly that switches the active timer between players and displays both countdowns on the board.",
+    "description": "My team and I built an FPGA peripheral with two independent countdown timers. Each timer can start, pause, resume, or reset independently, with intervals of a tenth of a second, one second, ten seconds, or one minute. We demonstrated it with a two-player chess clock that displays both countdowns on the board.",
     "stack": [
       "VHDL",
       "SCOMP assembly",
@@ -160,7 +160,7 @@
     "id": "grocery",
     "title": "Grocery Platform",
     "featured": false,
-    "description": "I built a web portal that helps grocery stores manage their store profiles, product listings, prices, and stock levels in one place. Stores can add products individually or import a CSV or Excel spreadsheet. Before an import, they can match their spreadsheet columns to the portal’s fields and preview the data, then add new products or update existing inventory in bulk.",
+    "description": "I built a web portal that helps grocery stores manage their profiles, products, prices, and stock levels, with bulk inventory imports from CSV or Excel files. The planned shopper app will help people find products in stock at nearby stores and compare prices and distances.",
     "stack": [
       "Next.js",
       "TypeScript",

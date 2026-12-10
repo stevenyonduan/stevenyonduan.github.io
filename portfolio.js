@@ -225,7 +225,7 @@ async function renderProjects() {
   const status = document.querySelector("#load-status");
 
   try {
-    const response = await fetch("projects.json?v=8", { cache: "no-cache" });
+    const response = await fetch("projects.json?v=9", { cache: "no-cache" });
     if (!response.ok) throw new Error(`Project list returned ${response.status}`);
     const projects = await response.json();
 
