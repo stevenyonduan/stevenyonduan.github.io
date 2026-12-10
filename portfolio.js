@@ -118,6 +118,10 @@ function projectRow(project) {
       const item = element("li");
       const anchor = element("a", "", link.label);
       anchor.href = link.url;
+      if (link.label === "Open live app" || link.label === "GitHub") {
+        anchor.target = "_blank";
+        anchor.rel = "noopener";
+      }
       item.append(anchor);
       links.append(item);
     }
@@ -132,7 +136,7 @@ async function renderProjects() {
   const status = document.querySelector("#load-status");
 
   try {
-    const response = await fetch("projects.json?v=3", { cache: "no-cache" });
+    const response = await fetch("projects.json?v=4", { cache: "no-cache" });
     if (!response.ok) throw new Error(`Project list returned ${response.status}`);
     const projects = await response.json();
 

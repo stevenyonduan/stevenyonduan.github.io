@@ -107,6 +107,80 @@
     ]
   },
   {
+    "id": "meridian",
+    "title": "Meridian — Personal Finance App",
+    "featured": false,
+    "status": "Georgia Tech · Team project",
+    "description": "My team and I built Meridian to help people manage their money in one place and see how today’s decisions could affect the months ahead. Users can record transactions or import them from a linked demo bank account, see where their money goes by month or category, and set monthly budgets and savings goals. A financial simulator shows how a major purchase or a change in income could affect their finances over the next 12 months.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Plaid Sandbox",
+      "OpenAI API",
+      "Google App Engine"
+    ],
+    "links": [
+      {
+        "label": "Open live app",
+        "url": "https://meridian-cs3300-g6.uk.r.appspot.com/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/NawafAlturayif/Meridian"
+      }
+    ],
+    "media": [
+      {
+        "src": "assets/meridian-landing.webp",
+        "alt": "Meridian landing page with links to the app’s main features",
+        "caption": "Landing page"
+      },
+      {
+        "src": "assets/meridian-overview.webp",
+        "alt": "Overview of monthly budgets, recent transactions, and savings progress",
+        "caption": "Overview dashboard"
+      },
+      {
+        "src": "assets/meridian-accounts.webp",
+        "alt": "Demo accounts showing assets, debts, and net worth",
+        "caption": "Linked accounts"
+      },
+      {
+        "src": "assets/meridian-transactions.webp",
+        "alt": "Transaction ledger with account filters and a linked demo bank",
+        "caption": "Transactions"
+      },
+      {
+        "src": "assets/meridian-insights.webp",
+        "alt": "Spending breakdown by category and monthly spending chart",
+        "caption": "Spending insights"
+      },
+      {
+        "src": "assets/meridian-budgets.webp",
+        "alt": "Monthly budget tracking with an overspending alert",
+        "caption": "Monthly budgets"
+      },
+      {
+        "src": "assets/meridian-goals.webp",
+        "alt": "Savings goals with progress and contribution history",
+        "caption": "Savings goals"
+      },
+      {
+        "src": "assets/meridian-forecast.webp",
+        "alt": "Financial simulator showing the effect of a change in income over 12 months",
+        "caption": "12-month forecast"
+      },
+      {
+        "src": "assets/meridian-assistant.webp",
+        "alt": "Assistant answering a question about grocery and dining spending",
+        "caption": "Finance assistant"
+      }
+    ]
+  },
+  {
     "id": "local-lens",
     "title": "Local Lens",
     "featured": false,
