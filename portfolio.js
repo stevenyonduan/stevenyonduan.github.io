@@ -6,6 +6,17 @@ function element(tag, className, text) {
 }
 
 function mediaItem(item) {
+  if (item.type === "youtube") {
+    const player = element("iframe");
+    player.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.videoId)}`;
+    player.title = item.alt || "YouTube project demo";
+    player.loading = "lazy";
+    player.referrerPolicy = "strict-origin-when-cross-origin";
+    player.allow = "encrypted-media; picture-in-picture";
+    player.allowFullscreen = true;
+    return player;
+  }
+
   if (item.type === "video") {
     const video = element("video");
     video.src = item.src;
@@ -133,7 +144,7 @@ function gallery(items, title) {
     figure.setAttribute("aria-label", `${title} media`);
     caption.setAttribute("aria-live", "polite");
     galleryArrows(frame, title, move);
-    if (items.every(item => item.type !== "video")) {
+    if (items.every(item => item.type !== "video" && item.type !== "youtube")) {
       trigger = element("button", "gallery-expand");
       trigger.type = "button";
       trigger.setAttribute("aria-label", `Expand ${title} screenshots`);
@@ -196,7 +207,7 @@ function projectRow(project) {
       const item = element("li");
       const anchor = element("a", "", link.label);
       anchor.href = link.url;
-      if (link.label === "Open live app" || link.label === "GitHub") {
+      if (["Open live app", "GitHub", "Watch on YouTube"].includes(link.label)) {
         anchor.target = "_blank";
         anchor.rel = "noopener";
       }
@@ -214,7 +225,7 @@ async function renderProjects() {
   const status = document.querySelector("#load-status");
 
   try {
-    const response = await fetch("projects.json?v=6", { cache: "no-cache" });
+    const response = await fetch("projects.json?v=7", { cache: "no-cache" });
     if (!response.ok) throw new Error(`Project list returned ${response.status}`);
     const projects = await response.json();
 

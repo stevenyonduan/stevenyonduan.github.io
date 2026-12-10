@@ -131,6 +131,32 @@
     ]
   },
   {
+    "id": "countdown",
+    "title": "Dual-Channel FPGA Countdown Timer",
+    "featured": true,
+    "status": "Georgia Tech · Hardware team project",
+    "description": "My team and I built a hardware peripheral that runs two independent countdown timers on an FPGA. Each timer can start, pause, resume, and reset independently, with timing options from tenths of a second to minutes. To demonstrate it, we wrote a chess clock in SCOMP assembly that switches the active timer between players and displays both countdowns on the board.",
+    "stack": [
+      "VHDL",
+      "SCOMP assembly",
+      "DE10-Standard FPGA",
+      "Quartus Prime"
+    ],
+    "links": [
+      {
+        "label": "Watch on YouTube",
+        "url": "https://www.youtube.com/watch?v=lg_pvp3TEa8"
+      }
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "videoId": "lg_pvp3TEa8",
+        "alt": "Dual-channel FPGA countdown timer and chess clock demonstration"
+      }
+    ]
+  },
+  {
     "id": "grocery",
     "title": "Grocery Platform",
     "featured": true,
@@ -156,26 +182,6 @@
         "src": "assets/grocery-preview.jpg",
         "alt": "Illustration of a grocery inventory table",
         "caption": "Inventory workflow illustration"
-      }
-    ]
-  },
-  {
-    "id": "countdown",
-    "title": "FPGA Countdown Timer",
-    "featured": true,
-    "status": "Demo video pending",
-    "description": "Wrote the SCOMP application for a VHDL peripheral that runs two countdowns independently. The peripheral supports pause, resume, and reset, and signals when a timer finishes.",
-    "stack": [
-      "SCOMP assembly",
-      "VHDL",
-      "DE10-Standard"
-    ],
-    "links": [],
-    "media": [
-      {
-        "src": "assets/countdown-preview.jpg",
-        "alt": "Illustration of an FPGA development board with a countdown display",
-        "caption": "Illustrative hardware preview"
       }
     ]
   },
