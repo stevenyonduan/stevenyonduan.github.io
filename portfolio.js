@@ -96,7 +96,17 @@ function projectRow(project) {
   else row.classList.add("project-text-only");
 
   if (project.status) info.append(element("p", "project-status", project.status));
-  info.append(heading, element("p", "description", project.description));
+  info.append(heading);
+  if (project.favorite) {
+    const favorite = element("aside", "project-favorite");
+    const icon = element("span", "favorite-icon", "★");
+    icon.setAttribute("aria-hidden", "true");
+    const label = element("p", "favorite-label");
+    label.append(icon, document.createTextNode("My personal favorite"));
+    favorite.append(label, element("p", "favorite-note", project.favorite));
+    info.append(favorite);
+  }
+  info.append(element("p", "description", project.description));
 
   if (project.stack?.length) {
     info.append(element("p", "stack", project.stack.join(" · ")));
