@@ -169,7 +169,8 @@
       "PostgreSQL",
       "SQLAlchemy",
       "Alembic",
-      "Docker Compose"
+      "Docker Compose",
+      "Codex"
     ],
     "links": [
       {
@@ -204,10 +205,17 @@
       "PostgreSQL",
       "Google Maps Platform",
       "OpenAI API",
-      "Google App Engine"
+      "Google App Engine",
+      "Codex",
+      "Claude Code"
     ],
     "links": [],
     "media": [
+      {
+        "src": "assets/local-lens-landing.png",
+        "alt": "Local Lens landing page with a preview of the map search and itinerary planner",
+        "caption": "Landing page"
+      },
       {
         "src": "assets/local-lens-search.png",
         "alt": "Restaurant search results with distance filters and pins on an Atlanta map",
@@ -236,35 +244,40 @@
     ]
   },
   {
-    "id": "campusfix",
-    "title": "CampusFix",
-    "featured": false,
-    "description": "Built an Android app that lets students report campus maintenance issues and staff manage requests. Used Firebase for role-based access and issue tracking.",
-    "stack": [
-      "Java",
-      "Android",
-      "Firebase"
-    ],
-    "links": [],
-    "media": [
-      {
-        "src": "assets/campusfix-preview.jpg",
-        "alt": "Illustration of a campus maintenance request form on a phone",
-        "caption": "Maintenance request workflow illustration"
-      }
-    ]
-  },
-  {
     "id": "buzzmatch",
-    "title": "Buzzmatch",
+    "title": "Buzzmatch — Student Team Finder",
     "featured": false,
-    "description": "Built profile and matchmaking APIs for a Georgia Tech Web Development Club project. Used embeddings and vector similarity to recommend potential teammates.",
+    "status": "Georgia Tech Web Development Club · Team project",
+    "description": "My team and I built Buzzmatch to help students find teammates for class projects, hackathons, and study groups. Users can browse profiles ranked by compatibility percentage, filter by major, year, or interests, save matches, and open message threads from their matches.",
     "stack": [
+      "React",
+      "TypeScript",
       "Node.js",
       "Express",
       "MongoDB"
     ],
     "links": [],
-    "media": []
+    "media": [
+      {
+        "src": "assets/buzzmatch-discover.png",
+        "alt": "Student discovery page with filters and profiles ranked by compatibility percentage",
+        "caption": "Discover teammates"
+      },
+      {
+        "src": "assets/buzzmatch-profile.png",
+        "alt": "Student profile showing a bio, skills, interests, and options to connect or pass",
+        "caption": "Student profile"
+      },
+      {
+        "src": "assets/buzzmatch-matches.png",
+        "alt": "Saved match showing the student's compatibility percentage and a link to message them",
+        "caption": "Saved matches"
+      },
+      {
+        "src": "assets/buzzmatch-messages.png",
+        "alt": "Messages page showing a conversation with a saved match",
+        "caption": "Message threads"
+      }
+    ]
   }
 ]
