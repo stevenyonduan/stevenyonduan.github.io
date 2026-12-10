@@ -33,6 +33,74 @@ function mediaItem(item) {
   return image;
 }
 
+function galleryArrows(frame, title, move) {
+  for (const [offset, label] of [[-1, "Previous"], [1, "Next"]]) {
+    const button = element("button", `gallery-arrow ${label.toLowerCase()}`);
+    button.type = "button";
+    button.setAttribute("aria-label", `${label} slide for ${title}`);
+    button.addEventListener("click", () => move(offset));
+    frame.append(button);
+  }
+}
+
+function markCurrent(buttons, active) {
+  buttons.forEach((button, index) => {
+    if (index === active) button.setAttribute("aria-current", "true");
+    else button.removeAttribute("aria-current");
+  });
+}
+
+function expandedGallery(items, title, select, move) {
+  const dialog = element("dialog", "gallery-dialog");
+  dialog.setAttribute("aria-label", `${title} screenshot gallery`);
+  const header = element("div", "gallery-dialog-header");
+  const close = element("button", "gallery-close", "Close");
+  close.type = "button";
+  close.autofocus = true;
+  close.addEventListener("click", () => dialog.close());
+  header.append(element("h3", "", title), close);
+
+  const frame = element("div", "gallery-dialog-frame");
+  const viewport = element("div", "media-content");
+  frame.append(viewport);
+  galleryArrows(frame, title, move);
+
+  const caption = element("p", "gallery-dialog-caption");
+  caption.setAttribute("aria-live", "polite");
+  const strip = element("div", "gallery-thumbnails");
+  strip.setAttribute("role", "group");
+  strip.setAttribute("aria-label", "Screenshot thumbnails");
+  const buttons = items.map((item, index) => {
+    const button = element("button", "gallery-thumbnail");
+    button.type = "button";
+    button.setAttribute("aria-label", `Slide ${index + 1}: ${item.caption || item.alt || "Screenshot"}`);
+    const image = mediaItem(item);
+    image.alt = "";
+    button.append(image);
+    button.addEventListener("click", () => select(index));
+    strip.append(button);
+    return button;
+  });
+
+  dialog.append(header, frame, caption, strip);
+  dialog.addEventListener("keydown", event => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    move(event.key === "ArrowLeft" ? -1 : 1);
+  });
+
+  function show(index, label) {
+    const image = mediaItem(items[index]);
+    image.loading = "eager";
+    viewport.replaceChildren(image);
+    caption.textContent = label;
+    markCurrent(buttons, index);
+    buttons[index].scrollIntoView({ block: "nearest", inline: "nearest" });
+  }
+
+  return { dialog, show };
+}
+
 function gallery(items, title) {
   const figure = element("figure", "gallery");
   const frame = element("div", "media-frame");
@@ -45,30 +113,40 @@ function gallery(items, title) {
 
   let active = 0;
   const dots = [];
+  let expanded;
+  let trigger;
+  const move = offset => show(active + offset);
 
   function show(index) {
     active = (index + items.length) % items.length;
     const item = items[active];
-    viewport.replaceChildren(mediaItem(item));
+    (trigger || viewport).replaceChildren(mediaItem(item));
     caption.textContent = items.length === 1
       ? item.caption || ""
       : [`${active + 1} / ${items.length}`, item.caption].filter(Boolean).join(" · ");
     legend.hidden = !caption.textContent;
-    dots.forEach((dot, position) => {
-      if (position === active) dot.setAttribute("aria-current", "true");
-      else dot.removeAttribute("aria-current");
-    });
+    markCurrent(dots, active);
+    if (expanded?.dialog.open) expanded.show(active, caption.textContent);
   }
 
   if (items.length > 1) {
     figure.setAttribute("aria-label", `${title} media`);
     caption.setAttribute("aria-live", "polite");
-    for (const [offset, label] of [[-1, "Previous"], [1, "Next"]]) {
-      const button = element("button", `gallery-arrow ${label.toLowerCase()}`);
-      button.type = "button";
-      button.setAttribute("aria-label", `${label} slide for ${title}`);
-      button.addEventListener("click", () => show(active + offset));
-      frame.append(button);
+    galleryArrows(frame, title, move);
+    if (items.every(item => item.type !== "video")) {
+      trigger = element("button", "gallery-expand");
+      trigger.type = "button";
+      trigger.setAttribute("aria-label", `Expand ${title} screenshots`);
+      trigger.setAttribute("aria-haspopup", "dialog");
+      trigger.addEventListener("click", () => {
+        if (!expanded) {
+          expanded = expandedGallery(items, title, show, move);
+          figure.insertBefore(expanded.dialog, legend);
+        }
+        expanded.dialog.showModal();
+        expanded.show(active, caption.textContent);
+      });
+      viewport.append(trigger);
     }
 
     const pagination = element("div", "gallery-dots");
@@ -136,7 +214,7 @@ async function renderProjects() {
   const status = document.querySelector("#load-status");
 
   try {
-    const response = await fetch("projects.json?v=4", { cache: "no-cache" });
+    const response = await fetch("projects.json?v=5", { cache: "no-cache" });
     if (!response.ok) throw new Error(`Project list returned ${response.status}`);
     const projects = await response.json();
 

@@ -11,7 +11,8 @@
       "Java",
       "Spring Boot",
       "PostgreSQL",
-      "Supabase"
+      "Supabase",
+      "Codex (GPT-6.2)"
     ],
     "links": [
       {
@@ -58,60 +59,11 @@
     "favorite": "SOWCIAL is my favorite because of the purpose it serves and the difference it could make in people’s lives. Working on it with my team gave me a clearer sense of the kind of work I want to do: build software that means something to the people who use it."
   },
   {
-    "id": "grocery",
-    "title": "Grocery Platform",
-    "featured": true,
-    "description": "Built a store portal and backend for managing grocery inventory, store profiles, and bulk product imports from CSV and Excel.",
-    "stack": [
-      "FastAPI",
-      "PostgreSQL",
-      "Next.js",
-      "Docker"
-    ],
-    "links": [
-      {
-        "label": "Open live app",
-        "url": "https://grocery-platform-iota.vercel.app"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/stevenyonduan/grocery-platform"
-      }
-    ],
-    "media": [
-      {
-        "src": "assets/grocery-preview.jpg",
-        "alt": "Illustration of a grocery inventory table",
-        "caption": "Inventory workflow illustration"
-      }
-    ]
-  },
-  {
-    "id": "countdown",
-    "title": "FPGA Countdown Timer",
-    "featured": true,
-    "status": "Demo video pending",
-    "description": "Wrote the SCOMP application for a VHDL peripheral that runs two countdowns independently. The peripheral supports pause, resume, and reset, and signals when a timer finishes.",
-    "stack": [
-      "SCOMP assembly",
-      "VHDL",
-      "DE10-Standard"
-    ],
-    "links": [],
-    "media": [
-      {
-        "src": "assets/countdown-preview.jpg",
-        "alt": "Illustration of an FPGA development board with a countdown display",
-        "caption": "Illustrative hardware preview"
-      }
-    ]
-  },
-  {
     "id": "meridian",
     "title": "Meridian — Personal Finance App",
-    "featured": false,
+    "featured": true,
     "status": "Georgia Tech · Team project",
-    "description": "My team and I built Meridian to help people manage their money in one place and see how today’s decisions could affect the months ahead. Users can record transactions or import them from a linked demo bank account, see where their money goes by month or category, and set monthly budgets and savings goals. A financial simulator shows how a major purchase or a change in income could affect their finances over the next 12 months.",
+    "description": "My team and I built Meridian to help people manage their money in one place and see how today’s decisions could affect the months ahead. Users can record transactions or import them from a linked demo bank account, review spending by month or category, and set budgets and savings goals. A simulator shows how a major purchase or income change could affect the next 12 months. The built-in assistant answers spending questions and can pass a spending report to a budgeting workflow that calculates a proposed limit. Users review the proposal and decide whether to save it.",
     "stack": [
       "React",
       "TypeScript",
@@ -120,16 +72,14 @@
       "PostgreSQL",
       "Plaid Sandbox",
       "OpenAI API",
-      "Google App Engine"
+      "Google App Engine",
+      "Codex (GPT-5, GPT-6)",
+      "Claude Code (Opus 5.5, Sonnet 5.5)"
     ],
     "links": [
       {
         "label": "Open live app",
         "url": "https://meridian-cs3300-g6.uk.r.appspot.com/"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/NawafAlturayif/Meridian"
       }
     ],
     "media": [
@@ -177,6 +127,55 @@
         "src": "assets/meridian-assistant.webp",
         "alt": "Assistant answering a question about grocery and dining spending",
         "caption": "Finance assistant"
+      }
+    ]
+  },
+  {
+    "id": "grocery",
+    "title": "Grocery Platform",
+    "featured": true,
+    "description": "Built a store portal and backend for managing grocery inventory, store profiles, and bulk product imports from CSV and Excel.",
+    "stack": [
+      "FastAPI",
+      "PostgreSQL",
+      "Next.js",
+      "Docker"
+    ],
+    "links": [
+      {
+        "label": "Open live app",
+        "url": "https://grocery-platform-iota.vercel.app"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/stevenyonduan/grocery-platform"
+      }
+    ],
+    "media": [
+      {
+        "src": "assets/grocery-preview.jpg",
+        "alt": "Illustration of a grocery inventory table",
+        "caption": "Inventory workflow illustration"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "title": "FPGA Countdown Timer",
+    "featured": true,
+    "status": "Demo video pending",
+    "description": "Wrote the SCOMP application for a VHDL peripheral that runs two countdowns independently. The peripheral supports pause, resume, and reset, and signals when a timer finishes.",
+    "stack": [
+      "SCOMP assembly",
+      "VHDL",
+      "DE10-Standard"
+    ],
+    "links": [],
+    "media": [
+      {
+        "src": "assets/countdown-preview.jpg",
+        "alt": "Illustration of an FPGA development board with a countdown display",
+        "caption": "Illustrative hardware preview"
       }
     ]
   },

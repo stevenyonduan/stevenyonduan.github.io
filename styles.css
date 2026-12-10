@@ -183,3 +183,81 @@ h3 { font-size: clamp(1.35rem, 3vw, 1.85rem); letter-spacing: -.04em; }
   font-weight: 700;
 }
 .favorite-note { margin: 0; }
+
+.gallery-expand {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+.gallery-expand:focus-visible { outline-offset: -4px; }
+
+body:has(.gallery-dialog[open]) { overflow: hidden; }
+
+.gallery-dialog {
+  --accent: #86d6bd;
+  width: min(calc(100% - 1rem), 82rem);
+  height: min(calc(100% - 1rem), 56rem);
+  max-width: none;
+  max-height: none;
+  padding: clamp(.65rem, 2vw, 1.25rem);
+  border: 1px solid #424944;
+  border-radius: .75rem;
+  background: #202521;
+  color: #f8f7f3;
+}
+.gallery-dialog[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  gap: .5rem;
+}
+.gallery-dialog::backdrop { background: rgb(12 17 14 / 83%); }
+.gallery-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.gallery-dialog-header h3 { font-size: clamp(1rem, 2.5vw, 1.45rem); }
+.gallery-close {
+  padding: .55rem .85rem;
+  border: 1px solid #707b73;
+  border-radius: .4rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+.gallery-dialog-frame {
+  position: relative;
+  min-height: 0;
+  padding-inline: clamp(2rem, 5vw, 3.25rem);
+}
+.gallery-dialog-frame .gallery-arrow {
+  width: clamp(1.85rem, 5vw, 2.75rem);
+  height: clamp(1.85rem, 5vw, 2.75rem);
+}
+.gallery-dialog-frame .previous { left: 0; }
+.gallery-dialog-frame .next { right: 0; }
+.gallery-dialog-caption { margin: 0; text-align: center; font-size: .875rem; }
+.gallery-thumbnails {
+  display: flex;
+  gap: .5rem;
+  overflow-x: auto;
+  padding: .35rem;
+}
+.gallery-thumbnail {
+  flex: 0 0 clamp(2.75rem, 9vw, 4.5rem);
+  aspect-ratio: 1;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid #707b73;
+  border-radius: .35rem;
+  background: #151a17;
+  cursor: pointer;
+}
+.gallery-thumbnail img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.gallery-thumbnail[aria-current="true"] { border-color: var(--accent); }
