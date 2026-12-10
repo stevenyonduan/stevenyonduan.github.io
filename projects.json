@@ -15,7 +15,11 @@
     ],
     "links": [
       {
-        "label": "View source",
+        "label": "Open live app",
+        "url": "https://dcb-6321-social-impact-platform.vercel.app/"
+      },
+      {
+        "label": "GitHub",
         "url": "https://github.com/stevenyonduan/DCB6321-Social-Impact-Platform"
       }
     ],
@@ -51,7 +55,7 @@
         "caption": "Volunteer profile"
       }
     ],
-    "favorite": "This is my favorite because of what we built it for. I wanted more people to find ways to volunteer close to home, and I wanted local nonprofits to have an easier way to reach people who care about their work."
+    "favorite": "SOWCIAL is my favorite because of the purpose it serves and the difference it could make in people’s lives. Working on it with my team gave me a clearer sense of the kind of work I want to do: build software that means something to the people who use it."
   },
   {
     "id": "grocery",
@@ -70,7 +74,7 @@
         "url": "https://grocery-platform-iota.vercel.app"
       },
       {
-        "label": "View source",
+        "label": "GitHub",
         "url": "https://github.com/stevenyonduan/grocery-platform"
       }
     ],
