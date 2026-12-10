@@ -192,21 +192,46 @@
   },
   {
     "id": "local-lens",
-    "title": "Local Lens",
+    "title": "Local Lens — Trip Planning App",
     "featured": false,
-    "description": "Led backend development for a trip planner. Built itinerary APIs, enforced ownership and access controls, and implemented distance calculations between places.",
+    "status": "Georgia Tech · Team project",
+    "description": "My team and I built Local Lens to help people discover nearby places and plan trips. Users can explore an interactive map, filter results by place type, and save itineraries. The built-in AI assistant can suggest places and create an itinerary from a conversation.",
     "stack": [
+      "React",
+      "TypeScript",
       "Java",
       "Spring Boot",
       "PostgreSQL",
-      "React"
+      "Google Maps Platform",
+      "OpenAI API",
+      "Google App Engine"
     ],
     "links": [],
     "media": [
       {
-        "src": "assets/local-lens-preview.jpg",
-        "alt": "Illustration of a trip itinerary next to a map",
-        "caption": "Itinerary workflow illustration"
+        "src": "assets/local-lens-search.png",
+        "alt": "Restaurant search results with distance filters and pins on an Atlanta map",
+        "caption": "Nearby place search"
+      },
+      {
+        "src": "assets/local-lens-mobile.jpeg",
+        "alt": "Mobile view with nearby food results pinned on the map",
+        "caption": "Mobile search"
+      },
+      {
+        "src": "assets/local-lens-dark-map.png",
+        "alt": "Dark-mode map of the Atlanta area with the place search panel open",
+        "caption": "Dark-mode map"
+      },
+      {
+        "src": "assets/local-lens-saved-itinerary.png",
+        "alt": "Saved two-stop game day itinerary with numbered stops on the Georgia Tech map",
+        "caption": "Saved itinerary"
+      },
+      {
+        "src": "assets/local-lens-ai-itinerary.png",
+        "alt": "AI chat beside the saved four-stop Saturday Around Georgia Tech itinerary it created",
+        "caption": "AI chat and the itinerary it created"
       }
     ]
   },
