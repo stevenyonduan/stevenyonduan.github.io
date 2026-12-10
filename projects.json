@@ -159,13 +159,17 @@
   {
     "id": "grocery",
     "title": "Grocery Platform",
-    "featured": true,
-    "description": "Built a store portal and backend for managing grocery inventory, store profiles, and bulk product imports from CSV and Excel.",
+    "featured": false,
+    "description": "I built a web portal that helps grocery stores manage their store profiles, product listings, prices, and stock levels in one place. Stores can add products individually or import a CSV or Excel spreadsheet. Before an import, they can match their spreadsheet columns to the portal’s fields and preview the data, then add new products or update existing inventory in bulk.",
     "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
       "FastAPI",
       "PostgreSQL",
-      "Next.js",
-      "Docker"
+      "SQLAlchemy",
+      "Alembic",
+      "Docker Compose"
     ],
     "links": [
       {
@@ -183,7 +187,8 @@
         "alt": "Illustration of a grocery inventory table",
         "caption": "Inventory workflow illustration"
       }
-    ]
+    ],
+    "status": "Full-stack project · Retail inventory"
   },
   {
     "id": "local-lens",
