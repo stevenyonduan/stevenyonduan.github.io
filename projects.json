@@ -157,6 +157,64 @@
     ]
   },
   {
+    "id": "sarango-coaching",
+    "title": "Sarango Executive Coaching",
+    "featured": false,
+    "status": "Web Design · Web Development",
+    "description": "I built the Sarango Executive Coaching website to help newly promoted leaders find coaching and workshops as they step into new roles. Visitors can explore coaching programs, read client testimonials, request a free leadership assessment, and book a discovery call.",
+    "stack": [
+      "WordPress",
+      "Elementor",
+      "Custom CSS",
+      "Website Deployment & Hosting",
+      "On-Page SEO",
+      "Mailchimp"
+    ],
+    "links": [
+      {
+        "label": "Open live website",
+        "url": "https://sarangocoaching.com/"
+      }
+    ],
+    "media": [
+      {
+        "src": "assets/sarango-coaching-home.webp",
+        "alt": "Desktop homepage with a coach portrait and a button to book a free discovery call",
+        "caption": "Desktop homepage"
+      },
+      {
+        "src": "assets/sarango-coaching-services.webp",
+        "alt": "Services dropdown grouping signature programs, coaching, consulting, and training",
+        "caption": "Services navigation"
+      },
+      {
+        "src": "assets/sarango-coaching-coaching-paths.webp",
+        "alt": "Four cards that guide visitors to coaching options based on their leadership challenges",
+        "caption": "Coaching paths"
+      },
+      {
+        "src": "assets/sarango-coaching-assessment.webp",
+        "alt": "Sign-up form for the free leadership self-assessment",
+        "caption": "Leadership assessment form"
+      },
+      {
+        "src": "assets/sarango-coaching-footer.webp",
+        "alt": "Site footer with navigation, contact information, and the weekly newsletter sign-up link",
+        "caption": "Footer and newsletter"
+      },
+      {
+        "src": "assets/sarango-coaching-tablet.webp",
+        "alt": "About page on a tablet with a coach biography, portrait, and discovery call button",
+        "caption": "Tablet about page"
+      },
+      {
+        "src": "assets/sarango-coaching-phone.webp",
+        "alt": "Phone homepage with a compact menu, discovery call button, and coach portrait",
+        "caption": "Phone homepage"
+      }
+    ]
+  },
+  {
     "id": "grocery",
     "title": "Grocery Platform",
     "featured": false,
