@@ -157,6 +157,41 @@
     ]
   },
   {
+    "id": "grocery",
+    "title": "Grocery Platform",
+    "featured": false,
+    "description": "I built a web portal that helps grocery stores manage their profiles, products, prices, and stock levels, with bulk inventory imports from CSV or Excel files. The planned shopper app will help people find products in stock at nearby stores and compare prices and distances.",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Alembic",
+      "Docker Compose",
+      "Codex"
+    ],
+    "links": [
+      {
+        "label": "Open live app",
+        "url": "https://grocery-platform-iota.vercel.app"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/stevenyonduan/grocery-platform"
+      }
+    ],
+    "media": [
+      {
+        "src": "assets/grocery-preview.jpg",
+        "alt": "Illustration of a grocery inventory table",
+        "caption": "Inventory workflow illustration"
+      }
+    ],
+    "status": "Full-stack project · Retail inventory"
+  },
+  {
     "id": "sarango-coaching",
     "title": "Sarango Executive Coaching",
     "featured": false,
@@ -213,41 +248,6 @@
         "caption": "Phone homepage"
       }
     ]
-  },
-  {
-    "id": "grocery",
-    "title": "Grocery Platform",
-    "featured": false,
-    "description": "I built a web portal that helps grocery stores manage their profiles, products, prices, and stock levels, with bulk inventory imports from CSV or Excel files. The planned shopper app will help people find products in stock at nearby stores and compare prices and distances.",
-    "stack": [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "FastAPI",
-      "PostgreSQL",
-      "SQLAlchemy",
-      "Alembic",
-      "Docker Compose",
-      "Codex"
-    ],
-    "links": [
-      {
-        "label": "Open live app",
-        "url": "https://grocery-platform-iota.vercel.app"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/stevenyonduan/grocery-platform"
-      }
-    ],
-    "media": [
-      {
-        "src": "assets/grocery-preview.jpg",
-        "alt": "Illustration of a grocery inventory table",
-        "caption": "Inventory workflow illustration"
-      }
-    ],
-    "status": "Full-stack project · Retail inventory"
   },
   {
     "id": "local-lens",

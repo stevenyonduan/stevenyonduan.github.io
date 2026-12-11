@@ -207,7 +207,7 @@ function projectRow(project) {
       const item = element("li");
       const anchor = element("a", "", link.label);
       anchor.href = link.url;
-      if (["Open live app", "GitHub", "Watch on YouTube"].includes(link.label)) {
+      if (["Open live app", "Open live website", "GitHub", "Watch on YouTube"].includes(link.label)) {
         anchor.target = "_blank";
         anchor.rel = "noopener";
       }
@@ -225,7 +225,7 @@ async function renderProjects() {
   const status = document.querySelector("#load-status");
 
   try {
-    const response = await fetch("projects.json?v=9", { cache: "no-cache" });
+    const response = await fetch("projects.json?v=10", { cache: "no-cache" });
     if (!response.ok) throw new Error(`Project list returned ${response.status}`);
     const projects = await response.json();
 
