@@ -158,7 +158,7 @@
   },
   {
     "id": "grocery",
-    "title": "Grocery Platform",
+    "title": "Mercat",
     "featured": false,
     "description": "I built a web portal that helps grocery stores manage their profiles, products, prices, and stock levels, with bulk inventory imports from CSV or Excel files. The planned shopper app will help people find products in stock at nearby stores and compare prices and distances.",
     "stack": [
@@ -175,7 +175,7 @@
     "links": [
       {
         "label": "Open live app",
-        "url": "https://grocery-platform-iota.vercel.app"
+        "url": "https://getmercat.vercel.app/"
       },
       {
         "label": "GitHub",
@@ -184,9 +184,44 @@
     ],
     "media": [
       {
-        "src": "assets/grocery-preview.jpg",
-        "alt": "Illustration of a grocery inventory table",
-        "caption": "Inventory workflow illustration"
+        "src": "assets/mercat-landing.webp",
+        "alt": "Mercat landing page with a crate of fresh produce and a preview of local pricing",
+        "caption": "Landing page"
+      },
+      {
+        "src": "assets/mercat-shopper-preview.webp",
+        "alt": "Illustrative map comparing tomato prices and showing distance and estimated availability",
+        "caption": "Shopper preview"
+      },
+      {
+        "src": "assets/mercat-login.webp",
+        "alt": "Mercat store sign-in form over a photograph of fresh produce",
+        "caption": "Store sign-in"
+      },
+      {
+        "src": "assets/mercat-dashboard.webp",
+        "alt": "Dashboard showing the store’s product count, last inventory update, and status",
+        "caption": "Store dashboard"
+      },
+      {
+        "src": "assets/mercat-inventory.webp",
+        "alt": "Searchable inventory table showing products, prices, units, and stock quantities",
+        "caption": "Inventory"
+      },
+      {
+        "src": "assets/mercat-upload.webp",
+        "alt": "Drag-and-drop upload screen for importing inventory from a CSV or Excel file",
+        "caption": "Inventory upload"
+      },
+      {
+        "src": "assets/mercat-store-profile.webp",
+        "alt": "Form for editing the store’s contact information, type, and hours",
+        "caption": "Store profile"
+      },
+      {
+        "src": "assets/mercat-mobile.webp",
+        "alt": "Mobile landing page describing common grocery shopping problems",
+        "caption": "Mobile landing page"
       }
     ],
     "status": "Full-stack project · Retail inventory"
