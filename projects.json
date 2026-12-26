@@ -76,12 +76,7 @@
       "Codex",
       "Claude Code"
     ],
-    "links": [
-      {
-        "label": "Open live app",
-        "url": "https://meridian-cs3300-g6.uk.r.appspot.com/"
-      }
-    ],
+    "links": [],
     "media": [
       {
         "src": "assets/meridian-landing.webp",
@@ -160,7 +155,7 @@
     "id": "grocery",
     "title": "Mercat",
     "featured": false,
-    "description": "I built a web portal that helps grocery stores manage their profiles, products, prices, and stock levels, with bulk inventory imports from CSV or Excel files. The planned shopper app will help people find products in stock at nearby stores and compare prices and distances.",
+    "description": "I built Mercat, a full-stack grocery platform that helps shoppers find nearby stores on an interactive map, compare unit prices, and check when stores last updated stock information. Store owners can manage their profiles, products, prices, and stock levels through a dashboard and import inventory in bulk from CSV or Excel files.",
     "stack": [
       "Next.js",
       "TypeScript",
@@ -169,6 +164,9 @@
       "PostgreSQL",
       "SQLAlchemy",
       "Alembic",
+      "Google Maps API",
+      "Places API",
+      "Geocoding API",
       "Docker Compose",
       "Codex"
     ],
@@ -176,10 +174,6 @@
       {
         "label": "Open live app",
         "url": "https://getmercat.vercel.app/"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/stevenyonduan/grocery-platform"
       }
     ],
     "media": [
@@ -189,9 +183,14 @@
         "caption": "Landing page"
       },
       {
-        "src": "assets/mercat-shopper-preview.webp",
-        "alt": "Illustrative map comparing tomato prices and showing distance and estimated availability",
-        "caption": "Shopper preview"
+        "src": "assets/mercat-offers.webp",
+        "alt": "Produce offers with unit prices and stock reports alongside an interactive map of Atlanta",
+        "caption": "Find groceries"
+      },
+      {
+        "src": "assets/mercat-stores.webp",
+        "alt": "Oak Street Market’s location, hours, directions, and inventory on the Atlanta map",
+        "caption": "Store details and inventory"
       },
       {
         "src": "assets/mercat-login.webp",
@@ -220,7 +219,7 @@
       },
       {
         "src": "assets/mercat-mobile.webp",
-        "alt": "Mobile landing page describing common grocery shopping problems",
+        "alt": "Mobile Mercat homepage with a Find groceries button and a crate of fresh produce",
         "caption": "Mobile landing page"
       }
     ],
